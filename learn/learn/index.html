@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn — Mold, Humidity & Indoor Air Quality | MTN PUR</title>
+<meta name="description" content="Practical guides on mold, humidity, and indoor air quality from MTN PUR — Omaha's mold testing and remediation experts.">
+<link rel="canonical" href="https://mtnpur.com/learn/">
+
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L1Q81FXPJJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L1Q81FXPJJ');</script>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #0c3849;
+  --navy-deep: #081f29;
+  --navy-mid: #1a4d63;
+  --blue: #2475a6;
+  --blue-light: #3a8fc4;
+  --blue-pale: #e8f0f5;
+  --white: #ffffff;
+  --off-white: #f8f9fb;
+  --gray-light: #e8edf2;
+  --gray: #8a9baa;
+  --text-dark: #0c1e27;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+  line-height: 1.65;
+}
+
+nav {
+  background: var(--navy);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+.nav-links { display: flex; gap: 28px; list-style: none; }
+.nav-links a {
+  color: rgba(255,255,255,0.78);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: white; }
+.nav-links a.active { color: white; }
+.nav-cta {
+  background: var(--blue);
+  color: white !important;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600 !important;
+}
+.hero {
+  background: var(--navy);
+  padding: 64px 32px 56px;
+  text-align: center;
+}
+.hero-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 600;
+  color: white;
+  line-height: 1.18;
+  max-width: 640px;
+  margin: 0 auto 20px;
+}
+.hero-deck {
+  font-size: clamp(15px, 2vw, 17px);
+  color: rgba(255,255,255,0.65);
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.72;
+}
+.articles {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 64px 24px 80px;
+}
+.section-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 28px;
+}
+.article-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.article-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 24px;
+  padding: 28px 0;
+  border-top: 1px solid var(--gray-light);
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.article-card:last-child {
+  border-bottom: 1px solid var(--gray-light);
+}
+.article-card:hover .article-title { color: var(--blue); }
+.article-card:hover .article-arrow { transform: translateX(4px); color: var(--blue); }
+.article-topic {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+.article-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(20px, 3vw, 26px);
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.22;
+  margin-bottom: 10px;
+  transition: color 0.2s;
+}
+.article-desc {
+  font-size: 14px;
+  color: #4a5f6d;
+  line-height: 1.65;
+  max-width: 560px;
+}
+.article-arrow {
+  font-size: 20px;
+  color: var(--gray);
+  margin-top: 4px;
+  transition: transform 0.2s, color 0.2s;
+  flex-shrink: 0;
+}
+.footer-cta {
+  background: var(--navy-deep);
+  padding: 72px 32px;
+  text-align: center;
+}
+.footer-cta-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+  margin-bottom: 16px;
+}
+.footer-cta h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(26px, 4vw, 42px);
+  font-weight: 600;
+  color: white;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+.footer-cta p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.65);
+  max-width: 480px;
+  margin: 0 auto 32px;
+  line-height: 1.7;
+}
+.cta-btn {
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  display: inline-block;
+  transition: background 0.2s;
+}
+.cta-btn:hover { background: var(--blue-light); }
+footer {
+  background: var(--navy-deep);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 32px;
+  text-align: center;
+}
+footer p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.35);
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
+footer a { color: rgba(255,255,255,0.45); text-decoration: none; }
+footer a:hover { color: rgba(255,255,255,0.7); }
+@media (max-width: 600px) {
+  nav { padding: 0 16px; }
+  .nav-links { display: none; }
+  .hero { padding: 48px 16px 40px; }
+  .articles { padding: 48px 16px 60px; }
+  .article-card { grid-template-columns: 1fr; gap: 0; }
+  .article-arrow { display: none; }
+  .footer-cta { padding: 48px 20px; }
+  footer { padding: 28px 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">MTN PUR</a>
+  <ul class="nav-links">
+    <li><a href="/learn/" class="active">Learn</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/pricing.html" class="nav-cta">Get Pricing</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="hero-eyebrow">MTN PUR · Learn</div>
+  <h1>Mold, Humidity &amp; Indoor Air Quality</h1>
+  <p class="hero-deck">Practical guides for homeowners — what to measure, what it means, and what to do about it.</p>
+</div>
+
+<div class="articles">
+  <div class="section-label">Articles</div>
+  <div class="article-list">
+    <a href="/learn/at-what-humidity-does-mold-grow/" class="article-card">
+      <div>
+        <div class="article-topic">Humidity &amp; Mold</div>
+        <div class="article-title">Humidity and Mold: Why 60% is a Dangerous Target</div>
+        <div class="article-desc">60% is the edge of the danger zone, not a safe ceiling. Here's why mold can grow at surfaces even when your humidity gauge reads normal — and what the number actually misses.</div>
+      </div>
+      <div class="article-arrow">→</div>
+    </a>
+    <a href="/learn/managing-humidity-at-home/" class="article-card">
+      <div>
+        <div class="article-topic">Humidity Management</div>
+        <div class="article-title">Managing Humidity at Home: What Actually Works</div>
+        <div class="article-desc">The right target, where to focus first, and the two things that move the needle more than anything else — including what your HVAC system needs to actually do its job.</div>
+      </div>
+      <div class="article-arrow">→</div>
+    </a>
+  </div>
+</div>
+
+<div class="footer-cta">
+  <div class="footer-cta-eyebrow">MTN PUR · Omaha, Nebraska</div>
+  <h2>Concerned about mold? Start with testing.</h2>
+  <p>Omaha's mold testing and remediation experts.</p>
+  <a href="/pricing.html" class="cta-btn">See Pricing</a>
+</div>
+
+<footer>
+  <p>MTN PUR · Omaha, Nebraska</p>
+  <p>Mold testing and remediation in Omaha and eastern Nebraska.</p>
+  <p style="margin-top:12px;"><a href="/learn/">Learn</a> &nbsp;·&nbsp; <a href="/pricing.html">Pricing</a> &nbsp;·&nbsp; <a href="/about.html">About</a></p>
+</footer>
+
+</body>
+</html>
