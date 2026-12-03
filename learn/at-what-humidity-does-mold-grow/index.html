@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Humidity and Mold: Why 60% is a Dangerous Target | MTN PUR</title>
+<meta name="description" content="The 60% RH rule is a starting point, not a guarantee. Learn how dew point and micro-condensation drive mold risk at surfaces even when your humidity gauge reads normal.">
+<meta property="og:title" content="Humidity and Mold: Why 60% is a Dangerous Target">
+<meta property="og:description" content="The 60% RH rule is a starting point, not a guarantee. Learn how dew point and micro-condensation drive mold risk at surfaces even when your humidity gauge reads normal.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://mtnpur.com/learn/at-what-humidity-does-mold-grow/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Humidity and Mold: Why 60% is a Dangerous Target",
+  "description": "The 60% RH rule is a starting point, not a guarantee. Learn how dew point and micro-condensation drive mold risk at surfaces even when your humidity gauge reads normal.",
+  "author": {"@type": "Organization", "name": "MTN PUR"},
+  "publisher": {"@type": "Organization", "name": "MTN PUR", "url": "https://mtnpur.com"},
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mtnpur.com"},
+      {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mtnpur.com/learn/"},
+      {"@type": "ListItem", "position": 3, "name": "Humidity and Mold: Why 60% is a Dangerous Target", "item": "https://mtnpur.com/learn/at-what-humidity-does-mold-grow/"}
+    ]
+  }
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L1Q81FXPJJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L1Q81FXPJJ');</script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0c3849;--navy-deep:#081f29;--navy-mid:#1a4d63;--blue:#2475a6;--blue-light:#3a8fc4;--blue-pale:#e8f0f5;--white:#ffffff;--off-white:#f8f9fb;--gray-light:#e8edf2;--gray:#8a9baa;--text-dark:#0c1e27}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;color:var(--text-dark);background:var(--white);line-height:1.65}
+nav{background:var(--navy);padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:white;text-decoration:none;letter-spacing:0.04em}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.78);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.nav-links a:hover{color:white}
+.nav-cta{background:var(--blue);color:white !important;padding:8px 18px;border-radius:6px;font-weight:600 !important}
+.hero{background:var(--navy);padding:64px 32px 56px;text-align:center}
+.hero-eyebrow{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--blue-light);margin-bottom:20px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,5vw,48px);font-weight:600;color:white;line-height:1.18;max-width:760px;margin:0 auto 20px}
+.hero-deck{font-size:clamp(15px,2vw,17px);color:rgba(255,255,255,0.72);max-width:620px;margin:0 auto 32px;line-height:1.72}
+.hero-meta{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
+.meta-item{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.45)}
+.meta-sep{color:rgba(255,255,255,0.2);font-size:12px}
+article{max-width:740px;margin:0 auto;padding:56px 24px 80px}
+article p{font-size:16px;line-height:1.78;color:#2a3d47;margin-bottom:20px}
+article p.lead{font-size:18px;line-height:1.72;color:var(--navy);font-weight:500;margin-bottom:24px}
+article h2{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3.5vw,32px);font-weight:600;color:var(--navy);margin:48px 0 16px;line-height:1.22}
+article h3{font-size:17px;font-weight:700;color:var(--navy);margin:28px 0 10px}
+article strong{color:var(--navy)}
+.section-rule{border:none;border-top:1px solid var(--gray-light);margin:48px 0 0}
+.humidity-scale{background:var(--off-white);border:1px solid var(--gray-light);border-radius:14px;padding:28px 24px;margin:32px 0}
+.scale-label{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gray);margin-bottom:16px}
+.scale-bar{display:flex;border-radius:8px;overflow:hidden;height:20px;margin-bottom:10px}
+.scale-seg{flex:1}
+.seg-green{background:#4ade80}.seg-yellow{background:#facc15}.seg-orange{background:#fb923c}.seg-red{background:#f87171}
+.scale-ticks{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:10px;color:var(--gray);margin-bottom:16px}
+.scale-legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.legend-item{display:flex;align-items:center;gap:8px;font-size:12px;color:#4a5f6d}
+.legend-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.callout{border-radius:12px;padding:24px 26px;margin:28px 0}
+.callout-blue{background:var(--blue-pale);border-left:4px solid var(--blue)}
+.callout-navy{background:var(--navy);border-left:4px solid var(--blue-light);color:white}
+.callout-warn{background:#fef9ec;border-left:4px solid #ca8a04}
+.callout-label{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:8px}
+.callout-blue .callout-label{color:var(--blue)}
+.callout-navy .callout-label{color:var(--blue-light)}
+.callout-warn .callout-label{color:#92400e}
+.callout h3{font-size:16px;font-weight:700;margin:0 0 8px}
+.callout-blue h3{color:var(--navy)}.callout-navy h3{color:white}.callout-warn h3{color:#78350f}
+.callout p{font-size:14px;line-height:1.65;margin:0}
+.callout-blue p{color:#2a3d47}.callout-navy p{color:white !important}.callout-warn p{color:#78350f}
+.room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:32px 0}
+.room-card{background:var(--off-white);border:1px solid var(--gray-light);border-radius:12px;padding:20px 22px}
+.room-card-header{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.room-icon{font-size:20px;flex-shrink:0}.room-name{font-size:14px;font-weight:700;color:var(--navy)}
+.room-risk{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;padding:3px 8px;border-radius:20px;margin-left:auto;flex-shrink:0}
+.risk-high{background:#fee2e2;color:#991b1b}.risk-moderate{background:#fef3c7;color:#92400e}.risk-variable{background:var(--blue-pale);color:var(--blue)}
+.room-desc{font-size:13px;color:#4a5f6d;line-height:1.55}
+.nebraska-section{background:var(--navy);border-radius:16px;padding:36px;margin:48px 0;color:white}
+.nebraska-eyebrow{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--blue-light);margin-bottom:12px}
+.nebraska-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,30px);font-weight:600;color:white;margin:0 0 16px}
+.nebraska-section p{color:rgba(255,255,255,0.72);font-size:15px;line-height:1.72;margin-bottom:24px}
+.season-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.season-card{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:18px 20px}
+.season-name{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--blue-light);margin-bottom:6px}
+.season-title{font-size:14px;font-weight:700;color:white;margin-bottom:8px;line-height:1.3}
+.season-desc{font-size:13px;color:rgba(255,255,255,0.65);line-height:1.6}
+.humidity-bar-wrap{margin:32px 0}
+.humidity-bar{display:flex;border-radius:10px;overflow:hidden;height:80px}
+.hb-zone{display:flex;flex-direction:column;justify-content:center;padding:0 20px}
+.hb-safe{background:#d1f0e0;flex:2}.hb-caution{background:#fef3c7;flex:1.5}.hb-danger{background:#fee2e2;flex:1}
+.hb-label{font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:var(--navy);letter-spacing:0.04em}
+.hb-desc{font-size:12px;color:#4a5f6d;margin-top:3px}
+.hb-note{font-size:13px;color:var(--gray);margin-top:10px;line-height:1.6;font-style:italic}
+.inline-cta{background:var(--blue-pale);border:1px solid #c5d9e8;border-radius:14px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:48px 0}
+.inline-cta-label{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.inline-cta h3{font-size:18px;font-weight:700;color:var(--navy);margin:0 0 6px}
+.inline-cta p{font-size:14px;color:#4a5f6d;margin:0}
+.cta-btn{background:var(--blue);color:white;text-decoration:none;padding:13px 24px;border-radius:8px;font-weight:600;font-size:15px;white-space:nowrap;transition:background 0.2s;flex-shrink:0}
+.cta-btn:hover{background:var(--blue-light)}
+.already-section{background:var(--off-white);border:1px solid var(--gray-light);border-radius:16px;padding:36px;margin:48px 0}
+.already-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,30px);font-weight:600;color:var(--navy);margin:0 0 16px}
+.already-section p{font-size:15px;color:#2a3d47;line-height:1.72;margin-bottom:16px}
+.already-section p:last-of-type{margin-bottom:0}
+.footer-cta{background:var(--navy-deep);padding:72px 32px;text-align:center}
+.footer-cta-eyebrow{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--blue-light);margin-bottom:16px}
+.footer-cta h2{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,4vw,42px);font-weight:600;color:white;margin-bottom:16px;line-height:1.2}
+.footer-cta p{font-size:16px;color:rgba(255,255,255,0.65);max-width:480px;margin:0 auto 32px;line-height:1.7}
+.footer-cta .cta-btn{font-size:16px;padding:15px 32px}
+footer{background:var(--navy-deep);border-top:1px solid rgba(255,255,255,0.08);padding:32px;text-align:center}
+footer p{font-size:13px;color:rgba(255,255,255,0.35);line-height:1.6;margin-bottom:4px}
+footer a{color:rgba(255,255,255,0.45);text-decoration:none}
+footer a:hover{color:rgba(255,255,255,0.7)}
+@media(max-width:600px){nav{padding:0 16px}.nav-links{display:none}.hero{padding:48px 16px 40px}article{padding:40px 16px 60px}.inline-cta{flex-direction:column}.footer-cta{padding:48px 20px}footer{padding:28px 20px}.nebraska-section{padding:28px 20px}.already-section{padding:28px 20px}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">MTN PUR</a>
+  <ul class="nav-links">
+    <li><a href="/learn/">Learn</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/pricing.html" class="nav-cta">Get Pricing</a></li>
+  </ul>
+</nav>
+<div class="hero">
+  <div class="hero-eyebrow">MTN PUR · Learn</div>
+  <h1>Humidity and Mold: Why 60% is a Dangerous Target</h1>
+  <p class="hero-deck">60% relative humidity is like driving a mountain road with your outside tires on the edge. You're still on the road — technically. But you're not in a position you want to stay in.</p>
+  <div class="hero-meta">
+    <span class="meta-item">MTN PUR</span>
+    <span class="meta-sep">·</span>
+    <span class="meta-item">Omaha, Nebraska</span>
+    <span class="meta-sep">·</span>
+    <span class="meta-item">Indoor Air Quality</span>
+  </div>
+</div>
+<article>
+  <p class="lead">60% relative humidity is like driving a mountain road with your outside tires on the edge. You're still on the road — technically. But you're not in a position you want to stay in. 50% is the rumble strip: a signal that you're close to the edge and need to move back toward the middle. The 60% rule isn't wrong. It's just not a place to be comfortable.</p>
+  <p>Mold doesn't grow in the air. It grows on surfaces — walls, framing, decking, concrete. And the humidity at those surfaces can be higher than what any gauge in the middle of a room will show you. This article is about what the number misses.</p>
+  <div class="humidity-scale">
+    <div class="scale-label">Relative Humidity — Indoor Risk Reference</div>
+    <div class="scale-bar">
+      <div class="scale-seg seg-green"></div>
+      <div class="scale-seg seg-green"></div>
+      <div class="scale-seg seg-yellow"></div>
+      <div class="scale-seg seg-orange"></div>
+      <div class="scale-seg seg-red"></div>
+    </div>
+    <div class="scale-ticks">
+      <span>30%</span><span>40%</span><span>50%</span><span>60%</span><span>70%</span><span>80%+</span>
+    </div>
+    <div class="scale-legend">
+      <div class="legend-item"><div class="legend-dot" style="background:#4ade80"></div>30–50% — Target range</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#facc15"></div>50–60% — Acceptable, watch closely</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#fb923c"></div>60–70% — Elevated risk</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#f87171"></div>70%+ — Active mold conditions</div>
+    </div>
+  </div>
+  <hr class="section-rule">
+  <h2>The 60% Rule — and Why It Falls Short</h2>
+  <p>50% isn't the danger zone — it's the buffer before the danger zone. A humidity gauge reading 60% in the center of a room is measuring the air in open space. The surfaces in that room — the concrete wall, the window frame, the corner where air doesn't circulate — may be running several degrees cooler than the air around them. And at those cooler surfaces, the effective humidity is higher than what the gauge shows.</p>
+  <p>This is why 50% matters. It's not that 50% is magic. It's that keeping room air at 50% gives cooler surfaces in the same space a meaningful buffer before they reach conditions where mold becomes active. At 60%, that buffer is gone for many surfaces in a typical home.</p>
+  <hr class="section-rule">
+  <h2>The Cold Surface Effect: What Your Humidity Gauge Misses</h2>
+  <p>The warmer the air, the more moisture it can hold. Cool it down, and it has to release some of that moisture somewhere.</p>
+  <p>This is where a humidity gauge can mislead you — it's reading the air in the middle of the room, not near the cold surfaces where the risk actually is.</p>
+  <p>The question is whether a surface is cool enough that the air touching it has reached its <strong>dew point</strong>: the temperature to which air must cool before it begins releasing its moisture as condensation.</p>
+  <p>Think of a cold glass of ice water on a hot, humid summer day — the glass sweats because it's below the air's dew point. The same thing happens on your basement exterior walls, window frames and other similar areas. On a cold glass, the condensation is visible. On concrete or wood framing, a similar thing is happening — but the moisture isn't visible to the eye.</p>
+  <p>This is <strong>micro-condensation</strong>: condensation too small to see. The surface looks dry — but the humidity there can be significantly higher than what your gauge reads, well into the range of mold growth.</p>
+  <div class="callout callout-blue">
+    <div class="callout-label">Key Concept</div>
+    <h3>Micro-condensation</h3>
+    <p>When air contacts a surface below its dew point, moisture condenses directly onto it — the same process that makes a cold glass of ice water sweat on a hot, humid day, but at a scale too small to see. The surface looks dry. It doesn't register on a humidity gauge. But the humidity at that surface can be significantly higher than what the gauge reads — well into the range of mold growth.</p>
+  </div>
+  <hr class="section-rule">
+  <h2>Localized Moisture Creates Localized Risk</h2>
+  <p>Humidity in a home is never uniform. A single source — a long shower, a pot of boiling water, a dryer exhausting indoors — can raise humidity substantially in one area without meaningfully changing readings across the rest of the house.</p>
+  <p>More importantly, the surfaces that become problematic are almost always the ones that run cooler than the surrounding air: exterior walls, below-grade concrete, window frames, corners where air circulation is limited. These are the locations where the dew point mechanism operates most aggressively, and where a humidity gauge positioned in the center of a room tells you the least about what's actually happening.</p>
+  <div class="callout callout-warn">
+    <div class="callout-label">What a Humidity Gauge Doesn't Tell You</div>
+    <h3>The reading in open air is not the reading at your walls</h3>
+    <p>A humidity gauge measures the air around it. It tells you nothing about surface temperatures, dew point conditions at specific locations, or whether micro-condensation is occurring where you can't see it. Elevated readings are a useful signal. Normal readings do not rule out active conditions at cool surfaces.</p>
+  </div>
+  <hr class="section-rule">
+  <h2>Where Dew Point Risk Concentrates by Room</h2>
+  <div class="room-grid">
+    <div class="room-card">
+      <div class="room-card-header">
+        <span class="room-icon">🚿</span>
+        <span class="room-name">Bathrooms</span>
+        <span class="room-risk risk-high">High Risk</span>
+      </div>
+      <p class="room-desc">Showers introduce large volumes of warm, humid air into a small space with tile and drywall surfaces that may run cooler than the steam. Without active exhaust ventilation running during and after a shower, dew point conditions are nearly guaranteed at grout lines, caulk seams, and exterior-facing walls.</p>
+    </div>
+    <div class="room-card">
+      <div class="room-card-header">
+        <span class="room-icon">🧺</span>
+        <span class="room-name">Laundry Room</span>
+        <span class="room-risk risk-high">High Risk</span>
+      </div>
+      <p class="room-desc">Washing and drying introduce large volumes of moisture into a typically small, often exterior-walled space. Even a properly vented dryer creates a humidity event. Surfaces around the dryer exhaust, the exterior wall, and the floor near the washer are all at risk.</p>
+    </div>
+    <div class="room-card">
+      <div class="room-card-header">
+        <span class="room-icon">🏚️</span>
+        <span class="room-name">Basement</span>
+        <span class="room-risk risk-high">High Risk</span>
+      </div>
+      <p class="room-desc">Below-grade concrete walls and floors run at ground temperature year-round — often 10–20°F cooler than conditioned air above. The dew point mechanism is persistent here: warm interior air contacts the cool slab and releases micro-condensation continuously throughout warmer months.</p>
+    </div>
+    <div class="room-card">
+      <div class="room-card-header">
+        <span class="room-icon">🛏️</span>
+        <span class="room-name">Bedrooms &amp; Living Areas</span>
+        <span class="room-risk risk-variable">Variable</span>
+      </div>
+      <p class="room-desc">Generally lower risk than below-grade spaces, but exterior-facing walls — especially in corners with limited air circulation — run cooler than interior walls and can drop below the room air's dew point during cold weather. North-facing exterior walls are the most common location.</p>
+    </div>
+    <div class="room-card">
+      <div class="room-card-header">
+        <span class="room-icon">🍳</span>
+        <span class="room-name">Kitchen</span>
+        <span class="room-risk risk-moderate">Moderate Risk</span>
+      </div>
+      <p class="room-desc">Cooking generates significant moisture and heat. The combination raises room humidity quickly. Exhaust ventilation helps but many range hoods recirculate rather than exhaust — leaving the moisture in the space. Surfaces near windows and exterior walls absorb the most risk.</p>
+    </div>
+  </div>
+  <div class="callout callout-blue">
+    <div class="callout-label">The Basement Example</div>
+    <h3>How the numbers change at a cold surface</h3>
+    <p>Your humidity gauge reads 55% in the center of the basement — well within the acceptable range. But the block wall along the north foundation is sitting at 58°F, while the room air is 68°F. When that warmer air contacts the cold wall, it cools. As it cools, it can hold less moisture. The relative humidity at that surface doesn't stay at 55% — it rises sharply — well above what the gauge reads.</p>
+  </div>
+  <div class="nebraska-section">
+    <div class="nebraska-eyebrow">Eastern Nebraska</div>
+    <h2>Humidity and Mold Risk in the Eastern Nebraska Climate</h2>
+    <p>Nebraska's climate creates conditions that stress indoor humidity management in ways that differ from coastal markets. The combination of humid summers, cold winters, and pronounced shoulder seasons means the dew point risk shifts considerably across the calendar.</p>
+    <div class="season-grid">
+      <div class="season-card">
+        <div class="season-name">Summer</div>
+        <div class="season-title">High outdoor humidity meets cool surfaces</div>
+        <div class="season-desc">Outdoor dew points routinely reach 65–70°F through July and August. When that air enters a conditioned space, it contacts cool concrete, below-grade walls, and A/C-cooled surfaces at or below its dew point. Basement micro-condensation is common throughout peak summer.</div>
+      </div>
+      <div class="season-card">
+        <div class="season-name">Winter</div>
+        <div class="season-title">Cold surfaces amplify interior moisture</div>
+        <div class="season-desc">Interior humidity sources — cooking, bathing, occupants — become more concentrated when windows are closed. Cold exterior walls and window frames drop well below interior dew points. Window condensation is the visible indicator; micro-condensation on exterior framing and sheathing is the more consequential version.</div>
+      </div>
+      <div class="season-card">
+        <div class="season-name">Spring &amp; Fall</div>
+        <div class="season-title">The shoulder season gap</div>
+        <div class="season-desc">When neither the furnace nor A/C is running, outdoor humidity can move indoors unchecked. A warm humid day in late September or April — or even December — can spike indoor humidity significantly. Surfaces that were at equilibrium become risk areas quickly.</div>
+      </div>
+      <div class="season-card">
+        <div class="season-name">Year-Round</div>
+        <div class="season-title">Below-grade concrete</div>
+        <div class="season-desc">Basement walls and floor slabs run at ground temperature in all seasons. In most eastern Nebraska homes, this means a consistent surface temperature differential from conditioned air whenever the space is occupied or heated — sustained dew point risk regardless of the calendar.</div>
+      </div>
+    </div>
+  </div>
+  <div class="inline-cta">
+    <div class="inline-cta-text">
+      <div class="inline-cta-label">MTN PUR · Omaha</div>
+      <h3>Concerned elevated humidity may have already started the mold growth process?</h3>
+      <p>Start with testing.</p>
+    </div>
+    <a href="/pricing.html" class="cta-btn">See Pricing</a>
+  </div>
+  <hr class="section-rule">
+  <h2>Why 50%, Not 60%</h2>
+  <p>At 60%, your tires are at the edge. The rumble strip is at 50% — a signal that you're okay, but should move back toward the center. The target is the other side of it: somewhere between 30 and 50%, where there's real road between you and the drop.</p>
+  <p>That's the range where conditions for mold growth are unlikely.</p>
+  <div class="humidity-bar-wrap">
+    <div class="humidity-bar">
+      <div class="hb-zone hb-safe">
+        <span class="hb-label">30–50%</span>
+        <span class="hb-desc">Target range</span>
+      </div>
+      <div class="hb-zone hb-caution">
+        <span class="hb-label">50–60%</span>
+        <span class="hb-desc">Elevated — act</span>
+      </div>
+      <div class="hb-zone hb-danger">
+        <span class="hb-label">60%+</span>
+        <span class="hb-desc">Danger zone</span>
+      </div>
+    </div>
+    <p class="hb-note">Risk increases as humidity rises — there is no single point where mold starts, but conditions become increasingly favorable above 50%.</p>
+  </div>
+  <div class="already-section">
+    <h2>If Mold Is Already Present</h2>
+    <p>Visible mold is almost always a late indicator. By the time growth is apparent to the eye, the underlying conditions have been present long enough for colonization to have already taken hold.</p>
+    <p>Reducing humidity after visible mold appears helps prevent further growth — but it won't address what's already there.</p>
+    <div class="callout callout-navy" style="margin-top:24px;margin-bottom:0;">
+      <div class="callout-label">MTN PUR Approach</div>
+      <h3>Like a doctor diagnoses before prescribing, we test before we treat.</h3>
+      <p>Our process starts with testing where conditions are most likely — not just where growth is visible. We test where micro-condensation and mold growth are most probable, identify what's driving the problem, and treat accordingly. A surface that looks clean after treatment is only part of the answer.</p>
+    </div>
+  </div>
+</article>
+<div class="footer-cta">
+  <div class="footer-cta-eyebrow">MTN PUR · Omaha, Nebraska</div>
+  <h2>Concerned about mold? Start with testing.</h2>
+  <p>Omaha's mold testing and remediation experts.</p>
+  <a href="/pricing.html" class="cta-btn">See Pricing</a>
+</div>
+<footer>
+  <p>MTN PUR · Omaha, Nebraska</p>
+  <p>Mold testing and remediation in Omaha and eastern Nebraska.</p>
+  <p style="margin-top:12px;"><a href="/learn/">Learn</a> &nbsp;·&nbsp; <a href="/pricing.html">Pricing</a> &nbsp;·&nbsp; <a href="/about.html">About</a></p>
+</footer>
+</body>
+</html>
