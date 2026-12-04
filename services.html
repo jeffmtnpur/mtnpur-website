@@ -138,7 +138,9 @@
   .nav-links.mobile-open li:last-child { border-bottom: none; margin-top: 16px; }
   .nav-links.mobile-open a { color: rgba(255,255,255,0.85) !important; padding: 14px 0; display: block; font-size: 16px !important; }
   .nav-links.mobile-open .nav-cta { background: var(--blue) !important; color: white !important; padding: 14px 24px !important; border-radius: 50px; text-align: center; display: block; }
-  .nav-links.mobile-open .nav-dropdown { display: none !important; }
+  .nav-links.mobile-open .nav-dropdown { display: none; padding-left: 16px; }
+  .nav-links.mobile-open .nav-dropdown.mobile-expanded { display: block; }
+  .nav-links.mobile-open .nav-dropdown a { padding: 10px 0; font-size: 14px !important; border-bottom: none; color: rgba(255,255,255,0.6) !important; }
   .nav-toggle.active span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
   .nav-toggle.active span:nth-child(2) { opacity: 0; }
   .nav-toggle.active span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
@@ -188,18 +190,18 @@
       <li class="nav-item">
         <a href="services.html">Services <span class="nav-arrow">▾</span></a>
         <div class="nav-dropdown">
-          <a href="services.html#testing">🔍 Mold Testing</a>
-          <a href="services.html#remediation">🏠 Mold Remediation</a>
+          <a href="services.html#testing">Mold Testing</a>
+          <a href="services.html#remediation">Mold Remediation</a>
           <a href="prevention.html">🛡 Mold Prevention</a>
         </div>
       </li>
       <li class="nav-item">
         <a href="omaha.html">Service Areas <span class="nav-arrow">▾</span></a>
         <div class="nav-dropdown">
-          <a href="omaha.html">📍 Omaha</a>
-          <a href="bellevue.html">📍 Bellevue</a>
-          <a href="papillion.html">📍 Papillion</a>
-          <a href="lincoln.html">📍 Lincoln</a>
+          <a href="omaha.html">Omaha</a>
+          <a href="bellevue.html">Bellevue</a>
+          <a href="papillion.html">Papillion</a>
+          <a href="lincoln.html">Lincoln</a>
         </div>
       </li>
       <li class="nav-item"><a href="/learn/">Learn</a></li>
@@ -436,15 +438,32 @@
       if (isOpen) {
         navLinks.classList.remove('mobile-open');
         navToggle.classList.remove('active');
+        navLinks.querySelectorAll('.nav-dropdown').forEach(function(d) { d.classList.remove('mobile-expanded'); });
       } else {
         navLinks.classList.add('mobile-open');
         navToggle.classList.add('active');
       }
     });
-    navLinks.querySelectorAll('a').forEach(function(link) {
+    // Accordion: tap parent nav item to toggle its dropdown on mobile
+    navLinks.querySelectorAll('.nav-item > a').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        if (navLinks.classList.contains('mobile-open') && window.innerWidth <= 900) {
+          var dropdown = link.parentElement.querySelector('.nav-dropdown');
+          if (dropdown) {
+            e.preventDefault();
+            var isExpanded = dropdown.classList.contains('mobile-expanded');
+            navLinks.querySelectorAll('.nav-dropdown').forEach(function(d) { d.classList.remove('mobile-expanded'); });
+            if (!isExpanded) dropdown.classList.add('mobile-expanded');
+          }
+        }
+      });
+    });
+    // Close nav when a leaf link is clicked
+    navLinks.querySelectorAll('.nav-dropdown a, li:not(.nav-item) > a').forEach(function(link) {
       link.addEventListener('click', function() {
         navLinks.classList.remove('mobile-open');
         navToggle.classList.remove('active');
+        navLinks.querySelectorAll('.nav-dropdown').forEach(function(d) { d.classList.remove('mobile-expanded'); });
       });
     });
   }
